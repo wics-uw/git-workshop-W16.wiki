@@ -6,7 +6,8 @@ To explain with an example, the [source code](https://github.com/wics-uw/website
 for the rest of the workshop.
 
 ### Committing and the Commit History
-Committing is how you make changes to content in a git repo, and every change is saved in the commit history. Having this is super useful because:   
+Committing is how you make changes to content in a git repo, and every change is saved in the commit history. This is one of the many differences between a git repository and a regular directory.
+Having a commit history is super useful because:   
 
 - It gives you the ability to return to the state of your repository before a specific commit
 - It shows you which commits break which things
@@ -20,5 +21,18 @@ learn more about it [here](https://medium.com/@pierreda/understanding-git-for-re
 ### Branches
 You will notice when you navigate to the code tab for any repository, you can view the branches for that repository. Our repo has 1 branch: **master**. Every git repository comes with a master branch, you can think of this as the "main" branch of your repo. 
 
-When you make a "branch off of main" 
+When you make a "branch off of master" you are creating a new _and separate_ commit path, that has all the commits that master does at the time of creation. Any changes on this branch will not affect your master branch unless you merge the branch back into master.  
 
+Branches can be used for:
+ - Developing a feature without affecting any of your working code
+ - Testing new features
+ - Saving the state of your repo at a particular time
+
+### Remotes
+
+Something about remotes here.
+
+### Forks
+Forks are a way for multiple people can contribute to one git project at the same time. A developer is said to have a fork of a main repo if they have their own personal copy of the repo that they treat as their own. To contribute back to the main repository, the main repository merges in changes from the developer's remote fork. Forks are a concept that exist outside of git itself, but they are still useful. In GitHub, developers submit _pull requests_ when they want to merge their fork into the mainline. In GitLab, they are called _merge requests_. They're the same thing.
+
+All of the people who contribute to the WiCS website have a fork of the site. You can see my fork of the website [here](https://github.com/fboxwala/website). As you will notice, my fork is (hopefully) up to date with the [WiCS website repo](https://github.com/wics-uw/website). The two master branches should have 
