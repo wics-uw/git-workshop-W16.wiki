@@ -18,4 +18,7 @@ The actual internals of how git handles this are more complicated than the scope
 learn more about it [here](https://medium.com/@pierreda/understanding-git-for-real-by-exploring-the-git-directory-1e079c15b807#.cdi17fu8p) and also other places on the internet.
 
 ### Branches
-You will notice when you navigate to the code tab for any repository, you can view the branches for that repository. Our repo has 1 branch: **master**. 
+You will notice when you navigate to the code tab for any repository, you can view the branches for that repository. Our repo has 1 branch: **master**. Every git repository comes with a master branch, you can think of this as the "main" branch of your repo. 
+
+When you make a "branch off of main" 
+
