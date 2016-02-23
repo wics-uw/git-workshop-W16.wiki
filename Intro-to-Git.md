@@ -17,7 +17,7 @@ Having a commit history is super useful because:
 - It shows you which commits break which things
 - It shows you how the repo evolved with each change
 
-You can poke around the commit history of this repo, by going to code tab > commits, or the much more [interesting commit history] (https://github.com/wics-uw/website/commits/master) of the WiCS website repository.
+You can poke around the commit history of this repo, by going to code tab > commits, or the much more [interesting commit history](https://github.com/wics-uw/website/commits/master) of the WiCS website repository.
 
 The actual internals of how git handles this are more complicated than the scope of this workshop. However, you can
 learn more about it [here](https://medium.com/@pierreda/understanding-git-for-real-by-exploring-the-git-directory-1e079c15b807#.cdi17fu8p) and also other places on the internet.
