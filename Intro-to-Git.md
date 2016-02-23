@@ -1,4 +1,4 @@
-Git is a version control system for software development. GitHub is a website for hosting projects that use git. Other such websites include [BitBucket](https://bitbucket.org/) and [GitLab](http://git.uwaterloo.ca).  
+Git is a version control system for software development. GitHub is a website for sharing and making public projects that use git. Other such websites include [BitBucket](https://bitbucket.org/) and [GitLab](http://git.uwaterloo.ca).  
 
 Basically, git and GitHub makes it easy for many people to contribute to a coding project (or other project).  
 
@@ -6,7 +6,13 @@ To explain with an example, the [source code](https://github.com/wics-uw/website
 for the rest of the workshop.
 
 ### Committing and the Commit History
-Committing is the only way you can ever make a change to content in a git repo, and every change is saved in the commit history. Having this is super useful because it gives you the ability to return to the state of your repository before a specific commit, and it shows you which commits break which things. You can poke around the commit history of this repo, by going to code tab > commits, or the much more [interesting commit history] (https://github.com/wics-uw/website/commits/master) of the WiCS website repository.
+Committing is how you make changes to content in a git repo, and every change is saved in the commit history. Having this is super useful because:   
+
+- It gives you the ability to return to the state of your repository before a specific commit
+- It shows you which commits break which things
+- It shows you how the repo evolved with each change
+
+You can poke around the commit history of this repo, by going to code tab > commits, or the much more [interesting commit history] (https://github.com/wics-uw/website/commits/master) of the WiCS website repository.
 
 The actual internals of how git handles this are more complicated than the scope of this workshop. However, you can
 learn more about it [here](https://medium.com/@pierreda/understanding-git-for-real-by-exploring-the-git-directory-1e079c15b807#.cdi17fu8p) and also other places on the internet.
