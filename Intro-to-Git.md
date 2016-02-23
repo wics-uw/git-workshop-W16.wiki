@@ -5,6 +5,10 @@ Basically, git and GitHub makes it easy for many people to contribute to a codin
 To explain with an example, the [source code](https://github.com/wics-uw/website) for the [WiCS website](http://wics.uwaterloo.ca) is a public git repository. The repository contains all of the code and content we've written for the website, and all the history of every change we've ever made to it. The repository you are in right now is just a copy of the code there - minus the history of changes. We'll refer to the WiCS website as an example 
 for the rest of the workshop.
 
+### Remotes and Locals
+
+The copy of your code that is hosted on GitHub is known as the remote copy of your code. You will be making a copy of this code on your own computer, so that you can view and edit all the files. This will be the local of your repository. 
+
 ### Committing and the Commit History
 Committing is how you make changes to content in a git repo, and every change is saved in the commit history. This is one of the many differences between a git repository and a regular directory.
 Having a commit history is super useful because:   
@@ -28,11 +32,9 @@ Branches can be used for:
  - Testing new features
  - Saving the state of your repo at a particular time
 
-### Remotes
-
-Something about remotes here.
-
 ### Forks
-Forks are a way for multiple people can contribute to one git project at the same time. A developer is said to have a fork of a main repo if they have their own personal copy of the repo that they treat as their own. To contribute back to the main repository, the main repository merges in changes from the developer's remote fork. Forks are a concept that exist outside of git itself, but they are still useful. In GitHub, developers submit _pull requests_ when they want to merge their fork into the mainline. In GitLab, they are called _merge requests_. They're the same thing.
+Forks are a way for multiple people can contribute to one git project at the same time. Having "a fork" of a repo means that you have a copy of a public repository that you treat as your own. To contribute back to the main repository, the main repository merges in changes from the developer's remote fork. Forks are a concept that exist outside of git itself, but they are still useful. In GitHub, developers submit _pull requests_ when they want to merge their fork into the mainline. In GitLab, they are called _merge requests_. They're the same thing.
 
-All of the people who contribute to the WiCS website have a fork of the site. You can see my fork of the website [here](https://github.com/fboxwala/website). As you will notice, my fork is (hopefully) up to date with the [WiCS website repo](https://github.com/wics-uw/website). The two master branches should have 
+All of the people who contribute to the WiCS website have a fork of the site. You can see my fork of the website [here](https://github.com/fboxwala/website). As you will notice, my fork is (hopefully) up to date with the [WiCS website repo](https://github.com/wics-uw/website). The two master branches should have the same content and same commit history, until either branch has a change made. If I make a change to my fork, I make a pull request to merge in into the WiCS website. If someone else makes a change to the WiCS website, I update my fork to match.
+
+As you can see in the Initial Setup Instructions, you will be forking this repo and making changes and submitting pull requests to it.
