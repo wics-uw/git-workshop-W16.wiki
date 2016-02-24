@@ -43,4 +43,4 @@ To get started actually doing things, click the following links based on the kin
 
 - [Windows](https://github.com/fboxwala/git-workshop-W16/wiki/Installation-Instructions:-Windows)
 - [Mac](https://github.com/fboxwala/git-workshop-W16/wiki/Installation-Instructions:-Mac)
-- [Linux](https://github.com/fboxwala/git-workshop-W16/wiki/Setup-your-Repository)
+- [Linux](https://github.com/fboxwala/git-workshop-W16/wiki/Installation-Instructions:-Linux)
