@@ -37,4 +37,4 @@ Forks are a way for multiple people can contribute to one git project at the sam
 
 All of the people who contribute to the WiCS website have a fork of the site. You can see my fork of the website [here](https://github.com/fboxwala/website). As you will notice, my fork is (hopefully) up to date with the [WiCS website repo](https://github.com/wics-uw/website). The two master branches should have the same content and same commit history, until either branch has a change made. If I make a change to my fork, I make a pull request to merge in into the WiCS website. If someone else makes a change to the WiCS website, I update my fork to match.
 
-As you can see in the Initial Setup Instructions, you will be forking this repo and making changes and submitting pull requests to it.
+As you can see in the you will be forking this repo and making changes and submitting pull requests to it.
