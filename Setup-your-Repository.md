@@ -18,11 +18,10 @@ Now to clone your repository:
 
 Where `username` will be replaced with your username. You can also copy this url on the top right of your repos page, next to the button that says `HTTPS`.
 
+Now if you run `ls` in your directory, you will see all the files and folders located in it, including the one you just cloned, called website. `cd website` to get into it.
+
 Now you have to tell git your name and email, so it knows who is making contributions.
 
-`git config user.name "Your name"
+`git config user.name "Your name"`
 
 `git config user.email "you@you.com`
-
-
-
