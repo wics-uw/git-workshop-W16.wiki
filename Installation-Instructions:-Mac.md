@@ -30,3 +30,6 @@ Now that Homebrew is installed, installing git is super easy!
 
 
 **That's it!**
+
+
+Once you've completed these steps you can move on to the [Setup your Repository](https://github.com/fboxwala/git-workshop-W16/wiki/Setup-your-Repository) page.
