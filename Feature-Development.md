@@ -8,10 +8,10 @@ can be _anything_ at _any place_ so feel free to get creative! And if it's somet
 
 Any time you start working on a new feature for a public git repository, you want to make sure that your local and remote forks of the repo are up to date with the public one. That way you are all synced up when you start making the changes. To do this, use the following commands:
 
-`git checkout master         # Check out your master branch`
-`git fetch upstream          # Fetch any new upstream code`
-`git rebase upstream/master  # Rebase your master branch to match upstream`
-`git push origin master      # Update your remote `origin` repository`
+`git checkout master         # Check out your master branch`  
+`git fetch upstream          # Fetch any new upstream code`   
+`git rebase upstream/master  # Rebase your master branch to match upstream`   
+`git push origin master      # Update your remote `origin` repository`  
 
 ### Making a New Branch
 
