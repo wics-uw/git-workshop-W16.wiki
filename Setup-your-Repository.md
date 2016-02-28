@@ -18,10 +18,18 @@ Now to clone your repository:
 
 Where `username` will be replaced with your username. You can also copy this url on the top right of your repos page, next to the button that says `HTTPS`.
 
-Now if you run `ls` in your directory, you will see all the files and folders located in it, including the one you just cloned, called website. `cd website` to get into it.
+Now if you run `ls` in your directory, you will see all the files and folders located in it, including the one you just cloned, called git-workshop-W16. `cd git-workshop-W16` to get into it.
 
 Now you have to tell git your name and email, so it knows who is making contributions.
 
 `git config user.name "Your name"`
 
 `git config user.email "you@you.com`
+
+Finally, add _this_ repo (and not your remote fork) as the `upstream` to your local copy.
+
+`git remote add upstream https://github.com/fboxwala/git-workshop-W16.git`
+
+This step is necessary for making sure your repo is up to date with this shared public repository.
+
+Once your repository is all set up, move on to [Feature Development](https://github.com/fboxwala/git-workshop-W16/wiki/Feature-Development)
