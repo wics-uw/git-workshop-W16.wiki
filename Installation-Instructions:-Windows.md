@@ -15,3 +15,15 @@ Install Atom from [here](https://atom.io/), and poke around a bit to get used to
 ### Installing Git
 
 You can install git for windows [here](https://git-scm.com/download/win). This will install both gitgui and gitbash on your computer. In this workshop we will be using gitbash.
+
+The following are the recommended installation options for this workshop:
+
+1) Select Components screen - The default setup for this should be fine, you can choose to add a desktop icon.
+
+2) Adjusting your PATH environment screen - Choose "Use git from git bash only"
+
+3) Choosing the SSH executable screen - Choose "Use OpenSSH"
+
+4) Configuring the line ending conversions screen - Choose "checkout Windows-style, commit Unix-style"
+
+5) Configuring terminal emulator screen - Choose "use MinTTY"
