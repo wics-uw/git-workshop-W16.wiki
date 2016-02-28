@@ -41,7 +41,6 @@ After you submit your PR, other contributors might add comments asking you to ch
 ```
 git add filename
 git commit --amend --no-edit
-
 ```
 
 Other changes you could potentially be asked to make might require you to add new commits. Sometimes you might end up adding too many commits, and you'll be asked to [Squash them](https://github.com/fboxwala/git-workshop-W16/wiki/Squashing-Commits).
