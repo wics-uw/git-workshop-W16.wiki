@@ -65,7 +65,7 @@ There are some conventions we follow for commit messages. Here is some great adv
     template changes separate from adding content, etc.
 + Ask for help if you're not sure how to do some of these things!
 
-Now just update your forks remote repo with the changes you just committed:
+Now just update your fork's remote repo with the changes you just committed:
 
 `git push origin HEAD`
 
