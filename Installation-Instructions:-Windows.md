@@ -27,3 +27,5 @@ The following are the recommended installation options for this workshop:
 4) Configuring the line ending conversions screen - Choose "checkout Windows-style, commit Unix-style"
 
 5) Configuring terminal emulator screen - Choose "use MinTTY"
+
+Once you've completed these steps you can move on to the [Setup your Repository](https://github.com/fboxwala/git-workshop-W16/wiki/Setup-your-Repository) page.
