@@ -14,7 +14,7 @@ Install Atom from [here](https://atom.io/), and poke around a bit to get used to
 
 ### Installing Git
 
-You can install git for windows [here](https://git-scm.com/download/win). This will install both gitgui and gitbash on your computer. In this workshop we will be using gitbash.
+You can install git for windows [here](https://git-scm.com/download/win). This will install both git gui and git bash on your computer. In this workshop we will be using git bash.
 
 The following are the recommended installation options for this workshop:
 
