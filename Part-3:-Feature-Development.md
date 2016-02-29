@@ -17,7 +17,7 @@ git push origin master      # Update your remote `origin` repository
 
 ### Making a New Branch
 
-Like I mentioned in the Intro to Git page, it's good practice to make a new branch before starting on a new feature. 
+Like I mentioned in the Intro to Git page, it's good practice to make a new branch before starting on a new feature (Insert Anna's coop horror story here). 
 To do this just run the following command:
 
 `git checkout -b "name-of-feature"`
