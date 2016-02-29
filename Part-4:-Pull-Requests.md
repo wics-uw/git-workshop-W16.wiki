@@ -1,4 +1,4 @@
-If you remember from 4 (or 5?) wiki pages ago, a Pull Request is how you request to make changes to a public git repository. 
+If you remember from 4 wiki pages ago, a Pull Request is how you request to make changes to a public git repository. 
 
 ### Submitting a Pull Request
 Now that you've made an event post and committed the changes to your personal fork of this repository, you are going to need to submit a pull request for the change to this repository.
