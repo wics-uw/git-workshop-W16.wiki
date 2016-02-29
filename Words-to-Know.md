@@ -18,3 +18,5 @@
 
 **pull request:** a request to merge the commit history of a fork of a public project into the main repo 
 
+
+[GitHub Glossary](https://help.github.com/articles/github-glossary/#repository)
