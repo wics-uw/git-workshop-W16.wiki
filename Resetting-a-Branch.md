@@ -13,3 +13,9 @@ To roll back the commits do something like:
 `git reset --hard 63ab2o^`
 
 This will delete all the commits up until and including the commit with hex 63ab2o.
+
+Now run:
+
+`git push --force origin HEAD`
+
+To update your remote repository. 
