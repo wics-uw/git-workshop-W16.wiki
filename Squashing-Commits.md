@@ -4,11 +4,11 @@ All this means is that you have a lot of commits for a task that could probably 
 
 `git log --format=oneline`
 
-This will print the commit history with the hex of each commit. Find the hex value of the commit you would like to squish all the ones above it into and then:
+This will print the commit history with the hex of each commit. Find the hex value of the commit you would like to squish all the ones above it into and hit q to exit the log. Then:
 
 `git rebase -i c9dq3v`
 
-This will open up a text editor listing all the commits up until the one you sent in the rebase command. Put a p in front of the commit you would like to keep and an s in front of all the commits you want to squash into it.
+This will open up a text editor listing all the commits up until the commit with hex value c9dq3v. Put a p in front of the commit you would like to keep and an s in front of all the commits you want to squash into it.
 
 Save the file, and run:
 
