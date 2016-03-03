@@ -8,7 +8,7 @@ First, run:
 
 Find the first six characters in the hex code for the commit you want to roll back to, then hit q to exit the log.
 
-To roll back the commits do:
+To roll back the commits do something like:
 
 `git reset --hard 63ab2o^`
 
