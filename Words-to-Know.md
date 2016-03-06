@@ -1,22 +1,22 @@
-**git:** source version control system for managing and editing code  
+**git:** a distributed version control system for managing and editing source code  
 
 **repo:** short for repository, a project that uses git  
 
-**github:** a website for hosting and making public a git repo  
+**GitHub:** a platform and website for hosting and making public a git repo  
 
-**fork:** a personal copy of a public repo  
+**fork:** a copy of a repo  
 
 **commit:** a change to a git repo  
 
 **commit history:** history of all changes made in a repo  
 
-**branch:** a subtree of a git repo, with its own unique commit history
+**branch:** a copy of the commit history at a given point for tracking new, divergent changes
 
-**remote:** the copy of your repository hosted on github (or another hosting site)  
+**remote:** a copy of the repository hosted on another computer, such as GitHub (or another hosting site)  
 
 **local:** the copy of your repository on your local machine 
 
-**pull request:** a request to merge the commit history of a fork of a public project into the main repo 
+**pull request:** a request to merge the commit history of a branch (possibly on a fork) into the main repo 
 
 
 [GitHub Glossary](https://help.github.com/articles/github-glossary/#repository)
