@@ -32,7 +32,7 @@ Things to look out for in an event post:
 - Markdown mistakes (hyperlinks, bolding etc)
 
 Once a mentor signs off on your PR, they will merge it into master and deploy our special workshop copy of the site.
-When your PR is merged you can view what the website now looks like [here](http://159.203.6.64:8000).
+When your PR is merged you can view what the website now looks like [here](https://wics-git-workshop.herokuapp.com/).
 
 ### Making Changes to a Pull Request
 
