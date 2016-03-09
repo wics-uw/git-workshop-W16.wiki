@@ -6,3 +6,4 @@ This workshop has barely scratched the surface of Git and Open Source software. 
 - Contribute to all the open source software that you are now using in your daily life
 - Apply for the [Google Summer of Code](http://summerofcode.withgoogle.com/)
 - Apply for an [Outreachy Internship](http://outreachy.org/)
+- Look up stuff about git and read it! This is actually way more interesting than it sounds I promise
