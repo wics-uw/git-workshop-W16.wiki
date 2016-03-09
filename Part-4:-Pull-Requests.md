@@ -47,3 +47,5 @@ git commit --amend --no-edit   # Amend your previous commit without editing the 
 Other changes you could potentially be asked to make might require you to add new commits. Sometimes you might end up adding too many commits, and you'll be asked to squash them (see [[Squashing Commits]]).
 
 If there is a problem with your commits that requires [[resetting a branch]], you could be asked to do that, too. 
+
+If you're all done the curriculum read the [[Beyond this Workshop]] page to see how else you can learn about Git and Open Source software.
