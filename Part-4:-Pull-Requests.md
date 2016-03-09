@@ -48,4 +48,4 @@ Other changes you could potentially be asked to make might require you to add ne
 
 If there is a problem with your commits that requires [[resetting a branch]], you could be asked to do that, too. 
 
-If you're all done the curriculum read the [[Beyond this Workshop]] page to see how else you can learn about Git and Open Source software.
+If you're all done the curriculum read the [[Part 5: Beyond this Workshop]] page to see how else you can learn about Git and Open Source software.
