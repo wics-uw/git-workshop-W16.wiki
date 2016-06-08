@@ -42,10 +42,34 @@ After you submit your PR, other contributors might add comments asking you to ch
 git status                     # See what's been changed
 git add filename               # Stage your changes for a commit
 git commit --amend --no-edit   # Amend your previous commit without editing the commit message
+git push origin HEAD -f        # **Force-push** (-f) your changes back to GitHub 
 ```
 
 Other changes you could potentially be asked to make might require you to add new commits. Sometimes you might end up adding too many commits, and you'll be asked to squash them (see [[Squashing Commits]]).
 
 If there is a problem with your commits that requires [[resetting a branch]], you could be asked to do that, too. 
+
+---
+
+#### Aside: Warning! Don't `git pull`! ####
+
+If you forget to push your amended commits with the `-f` flag (for "force"), git will reject your changes by default:
+
+```
+$ git push origin HEAD 
+To git@github.com:j2smith/awesomesauce-repo.git
+ ! [rejected]        HEAD -> test-fail (non-fast-forward)
+error: failed to push some refs to 'git@github.com:j2smith/awesomesauce-repo.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. Integrate the remote changes (e.g.
+hint: 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+```
+
+**THIS HINT IS WRONG.** The hint makes sense if you are working on a shared repository with a number of other contributors; it is possible that they could have made changes in the interim since you last fetched the remote repository. However, when we're working with GitHub, we *know* that we are the only person working on the remote "origin" repo. The reason we get this error message is because our amend mutated our git tree, and by default git doesn't want you to accidentally break things with mutation. However, since we're working on a feature branch, it is okay to mutate history.
+
+**Do not `git pull`!** Use `git push origin HEAD -f` instead.
+
+---
 
 If you're all done the curriculum read the [[Part 5: Beyond this Workshop]] page to see how else you can learn about Git and Open Source software.
